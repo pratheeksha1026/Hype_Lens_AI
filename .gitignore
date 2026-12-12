@@ -1,0 +1,11 @@
+backend/.env
+backend/.venv/
+backend/instance/
+backend/app/instance/
+backend/uploads/*
+!backend/uploads/.gitkeep
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
